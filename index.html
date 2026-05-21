@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arya Laqif | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0a0a0f;
+      color: #e0e0ff;
+      overflow-x: hidden;
+    }
+    
+    .cyber-grid {
+      background-image: 
+        linear-gradient(#6b00ff15 1px, transparent 1px),
+        linear-gradient(90deg, #6b00ff15 1px, transparent 1px);
+      background-size: 50px 50px;
+    }
+
+    .neon-text {
+      text-shadow: 0 0 15px #00d4ff,
+                   0 0 30px #6b00ff;
+    }
+
+    .hero-text {
+      animation: glow 2s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 15px #00d4ff; }
+      to { text-shadow: 0 0 35px #6b00ff, 0 0 50px #00d4ff; }
+    }
+
+    .floating {
+      animation: float 6s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-25px); }
+    }
+
+    .card-hover {
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-20px) scale(1.03);
+      box-shadow: 0 0 40px rgba(107, 0, 255, 0.7);
+    }
+  </style>
+</head>
+<body class="cyber-grid">
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 w-full bg-black/70 backdrop-blur-lg z-50 border-b border-purple-500/30 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+      <h1 class="text-3xl font-bold neon-text">ARYA<span class="text-cyan-400">LAQIF</span></h1>
+      <div class="space-x-8 text-lg">
+        <a href="#home" class="hover:text-cyan-400 transition">Home</a>
+        <a href="#about" class="hover:text-cyan-400 transition">About</a>
+        <a href="#jasa" class="hover:text-cyan-400 transition">Jasa</a>
+        <a href="#contact" class="hover:text-cyan-400 transition">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="min-h-screen flex items-center justify-center relative cyber-gradient">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,#6b00ff30_0%,transparent_70%)]"></div>
+    
+    <div class="text-center px-6 max-w-5xl relative z-10" data-aos="zoom-in">
+      <h1 class="text-6xl md:text-7xl font-bold mb-6 hero-text">ARYA LAQIF</h1>
+      
+      <div class="mb-8">
+        <p id="typing" class="text-2xl md:text-3xl text-cyan-200 h-10"></p>
+      </div>
+
+      <p class="text-lg max-w-2xl mx-auto leading-relaxed mb-12">
+        Halo! Saya mahasiswa yang sedang belajar membuat website.<br>
+        Semoga saya sukses di masa depan ✨
+      </p>
+
+      <a href="https://wa.me/6282279079236" target="_blank"
+         class="inline-flex items-center gap-3 px-10 py-5 bg-white text-purple-700 font-bold text-xl rounded-2xl hover:scale-110 active:scale-95 transition-all duration-300 shadow-lg shadow-purple-500/50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+        Chat via WhatsApp
+      </a>
+    </div>
+
+    <!-- Floating Decor -->
+    <div class="absolute bottom-10 left-10 text-6xl floating" style="animation-delay: 0s;">💻</div>
+    <div class="absolute top-32 right-20 text-6xl floating" style="animation-delay: 2s;">✨</div>
+    <div class="absolute bottom-40 right-32 text-5xl floating" style="animation-delay: 4s;">🚀</div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-[#0f0f1a]">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16 neon-text" data-aos="fade-up">Tentang Saya</h2>
+      
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div data-aos="fade-right">
+          <p class="text-xl leading-relaxed text-gray-300">
+            Saya adalah mahasiswa yang sangat passionate di bidang web development. 
+            Meskipun masih dalam tahap belajar, saya selalu berusaha membuat website yang modern, 
+            responsif, dan memiliki kesan cyber/futuristik.
+          </p>
+        </div>
+        <div data-aos="fade-left" class="bg-gradient-to-br from-purple-900/50 to-cyan-900/30 p-10 rounded-3xl border border-purple-400/30">
+          <h3 class="text-2xl font-bold mb-6 text-center">Sedang Saya Pelajari</h3>
+          <div class="grid grid-cols-2 gap-4 text-lg">
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> HTML & CSS</div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> JavaScript</div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> Tailwind CSS</div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> UI/UX Design</div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> Logo Design</div>
+            <div class="flex items-center gap-3"><i class="fas fa-check text-cyan-400"></i> Animasi Web</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Jasa -->
+  <section id="jasa" class="py-24">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-5xl font-bold text-center mb-16 neon-text" data-aos="fade-up">Jasa yang Saya Tawarkan</h2>
+      
+      <div class="grid md:grid-cols-2 gap-10">
+        <div class="card-hover bg-[#1a1a2e] border border-purple-500 rounded-3xl p-10" data-aos="fade-up" data-aos-delay="100">
+          <div class="text-6xl mb-6">🌐</div>
+          <h3 class="text-4xl font-bold mb-6">Pembuatan Website</h3>
+          <ul class="space-y-4 text-lg">
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Landing Page Modern</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Portfolio Keren</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Website Bisnis</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Blog / Personal Site</li>
+          </ul>
+          <p class="mt-10 text-cyan-400 text-xl font-semibold">Mulai dari Rp 10.000</p>
+        </div>
+
+        <div class="card-hover bg-[#1a1a2e] border border-cyan-500 rounded-3xl p-10" data-aos="fade-up" data-aos-delay="300">
+          <div class="text-6xl mb-6">🎨</div>
+          <h3 class="text-4xl font-bold mb-6">Desain Logo</h3>
+          <ul class="space-y-4 text-lg">
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Logo Minimalis</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Logo Cyber / Futuristik</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Logo Brand Bisnis</li>
+            <li class="flex items-center gap-3"><i class="fas fa-check text-green-400"></i> Logo Personal</li>
+          </ul>
+          <p class="mt-10 text-purple-400 text-xl font-semibold">Mulai dari Rp 10.000</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 bg-[#0f0f1a]">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h2 class="text-5xl font-bold mb-8 neon-text" data-aos="fade-up">Mau Kerja Sama?</h2>
+      <p class="text-2xl mb-12" data-aos="fade-up" data-aos-delay="200">Hubungi saya sekarang via WhatsApp</p>
+      
+      <a href="https://wa.me/6282279079236" target="_blank"
+         class="group inline-flex items-center gap-4 bg-gradient-to-r from-purple-600 to-cyan-500 text-white text-2xl font-bold px-16 py-8 rounded-3xl hover:scale-110 active:scale-95 transition-all duration-300 shadow-2xl shadow-purple-500/60">
+        <i class="fab fa-whatsapp text-5xl group-active:rotate-12 transition"></i>
+        <div>
+          Chat via WhatsApp<br>
+          <span class="text-lg font-normal">+62 822-7907-9236</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="text-center py-10 text-gray-500 border-t border-purple-900/50">
+    <p>© 2026 Arya Laqif • Masih Belajar • Semangat!</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 1000 });
+
+    // Typing Effect
+    const texts = ["Web Developer Pemula", "Mahasiswa yang Semangat", "Mau Sukses Bareng!"];
+    let count = 0;
+    let index = 0;
+    let currentText = '';
+    let letter = '';
+
+    function type() {
+      if (count === texts.length) count = 0;
+      currentText = texts[count];
+      
+      letter = currentText.slice(0, ++index);
+      document.getElementById('typing').textContent = letter;
+      
+      if (letter.length === currentText.length) {
+        count++;
+        index = 0;
+        setTimeout(type, 2000);
+      } else {
+        setTimeout(type, 80);
+      }
+    }
+
+    window.onload = () => {
+      setTimeout(type, 1000);
+    };
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('py-3', 'shadow-2xl');
+      } else {
+        navbar.classList.remove('py-3', 'shadow-2xl');
+      }
+    });
+  </script>
+</body>
+</html>
